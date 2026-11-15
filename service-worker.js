@@ -1,4 +1,4 @@
-const CACHE = 'assignment-editor-stage2-v1';
+const CACHE = 'assignment-editor-stage3-v1';
 
 const ASSETS = [
   './',
